@@ -18,6 +18,11 @@
             <li class="list-group-item">
                 <h5>{{ $post->title }}</h5>
                 <p>{{ $post->body }}</p>
+                <form method="POST" action="{{ route('posts.destroy', $post) }}" class="mt-2" onsubmit="return confirm('Delete this post?')">
+                    @csrf
+                    @method('DELETE')
+                    <button class="btn btn-sm btn-danger">Delete</button>
+                </form>
             </li>
         @endforeach
     </ul>
