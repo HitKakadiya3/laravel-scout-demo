@@ -22,3 +22,7 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# MeiliSearch
+meilisearch.exe
+/data.ms
